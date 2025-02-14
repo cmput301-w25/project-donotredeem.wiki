@@ -16,8 +16,4 @@ Ibrahim
 2. Will work on implementing the user stories labeled as Project Part 3.
 3. Not really.
 
-Jayesh
-Ayaan
-Samridhi
-Heer
-Aditya
+
