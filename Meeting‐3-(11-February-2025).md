@@ -16,4 +16,27 @@ Ibrahim
 2. Will work on implementing the user stories labeled as Project Part 3.
 3. Not really.
 
+Samridhi
+1. I worked on the user stories, UI mock ups of the app.
+2. Will work on implementing the user stories labeled as Project Part 3.
+3. Nothing as of now.
 
+Heer
+1. I worked on user stories, UI mock ups and CRC cards.
+2. Will work on implementing the user stories labeled as Project Part 3.
+3. Nothing.
+
+Aditya
+1. I worked on user stories, UI layouts and CRC cards.
+2. Will work on implementing the user stories labeled as Project Part 3.
+3. Nothing as of now.
+
+Ayaan
+1. I worked on user stories, UI layouts and CRC cards.
+2. Will work on implementing the user stories labeled as Project Part 3.
+3. Not really.
+
+Jayesh
+1. I worked on a part of the user stories and the UI layout of the app.
+2. Will work on implementing the user stories labeled as Project Part 3.
+3. Nothing.
