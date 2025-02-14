@@ -18,4 +18,6 @@ Click [Here](https://github.com/cmput301-w25/project-donotredeem/blob/main/Proje
 
 ***
 
+## Figma
+
 [Figma Link](https://www.figma.com/design/AZEHe88CvMnC2RAvJ5EnxZ/DoNotRedeem-CMPUT301's-team-library?node-id=0-1&t=0ovX6X8vvqv35c99-1) to our UI mock Up!
