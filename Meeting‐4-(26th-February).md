@@ -4,9 +4,9 @@ We discussed our database implementation with the TA. He provided guidance on im
 
 Reflection Questions:
 
-What did you work on?
-What will you work on next?
-Is there anything blocking you?
+* What did you work on?
+* What will you work on next?
+* Is there anything blocking you?
 
 Aditya
 
@@ -22,15 +22,15 @@ Ayaan
 
 Samridhi
 
-1. I worked on the add mood event fragment to get permissions and other details.
-2. 
-3. 
+1. I worked on the add mood event fragment to get camera, gallery and location permissions.
+2. I will work on getting the other details from user.
+3. Database connection.
 
 Heer
 
-1. I worked on the XML of mood history, map, mood event adapter.
-2. 
-3. 
+1. I worked on the XML of mood history, map and mood event adapter.
+2. I will work on retrieving data from database.
+3. Setting up the database.
 
 Jayesh
 
