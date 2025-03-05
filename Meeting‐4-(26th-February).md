@@ -22,15 +22,15 @@ Ayaan
 
 Samridhi
 
-1. I worked on the add mood event fragment to get camera, gallery and location permissions.
-2. I will work on getting the other details from user.
-3. Database connection.
+1. 
+2. 
+3. 
 
 Heer
 
-1. I worked on the XML of mood history, map and mood event adapter.
-2. I will work on retrieving data from database.
-3. Setting up the database.
+1. 
+2. 
+3. 
 
 Jayesh
 
