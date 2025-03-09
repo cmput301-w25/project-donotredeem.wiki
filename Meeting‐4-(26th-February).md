@@ -34,12 +34,12 @@ Heer
 
 Jayesh
 
-1. I worked on creating the XMLS for Multiple Layouts.
+1. I worked on creating the XMLS for Multiple Layouts (US 01.03.01).
 2. Next I will implement the user interface as per sigma.
 3. 
 
 Ibrahim
 
-1. I worked on creating the XMLS for Multiple Layouts.
+1. I worked on creating the XMLS for Multiple Layouts (US 01.03.01 and US 02.04.01).
 2. Next I will implement the user interface as per sigma.
 3. 
