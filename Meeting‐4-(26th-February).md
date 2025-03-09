@@ -10,36 +10,36 @@ Reflection Questions:
 
 Aditya
 
-1. 
-2. 
+1. I worked on setting up the Filter Mood fragment and filtering the mood history according to keyword search.
+2. Next I will work on Filtering the moods based on Mood Type and Durations
 3. 
 
 Ayaan
 
-1. 
-2. 
+1. Worked on implementing the updated database approach. 
+2. After setting up the database, I will work on adding the moods to the database.
 3. 
 
 Samridhi
 
-1. 
-2. 
+1. I worked on collecting user permissions such as gallery, camera and location
+2. Next I will work on collecting other textual data, setting constraints and creating a mood event.
 3. 
 
 Heer
 
-1. 
-2. 
+1. I worked on displaying demo moods on the Mood History and Profile Page.
+2. Next I will work on retrieving actual user moods from the database and displaying those in correct order.
 3. 
 
 Jayesh
 
-1. 
-2. 
+1. I worked on creating the XMLS for Multiple Layouts.
+2. Next I will implement the user interface as per sigma.
 3. 
 
 Ibrahim
 
-1. 
-2. 
+1. I worked on creating the XMLS for Multiple Layouts.
+2. Next I will implement the user interface as per sigma.
 3. 
