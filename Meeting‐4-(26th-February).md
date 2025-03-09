@@ -25,6 +25,7 @@ Samridhi
 1. I worked on collecting user permissions such as gallery, camera and location (US 02.02.01).
 2. Next I will work on collecting other textual data, setting constraints and creating a mood event.
 3. I was confused whether different APIS need different user permissions in the manifest which the TA cleared later.
+
 Heer
 
 1. I worked on displaying demo moods on the Mood History and Profile Page.
