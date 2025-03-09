@@ -22,13 +22,13 @@ Ayaan
 
 Samridhi
 
-1. I finished Add Mood, Resolved bugs and created all required constraints (US 01.01.01, US 02.01.01 and US 01.02.01)
+1. I finished Add Mood, Resolved bugs and created all required constraints (US 01.01.01, US 02.04.01, US 02.01.01 and US 01.02.01)
 2. Next, I will work on editing Figma, starting UML and UI Testing.
 3. I had to look into fixing Null Pointer Exception errors that were caused by the Add Mood Animation. 
 
 Heer
 
-1. I finished Mood History and resolved all bugs (US 01.02.01 and US 04.01.01).
+1. I finished Mood History and resolved all bugs (US 02.04.01, US 01.02.01 and US 04.01.01).
 2. Next, I will work on Viewing a specific mood and its complete details (US 01.04.01). 
 3. I had to look into how fragments were being stacked which was leading to the app crashing.
 
