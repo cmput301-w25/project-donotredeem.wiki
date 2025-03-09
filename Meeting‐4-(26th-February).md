@@ -10,7 +10,7 @@ Reflection Questions:
 
 Aditya
 
-1. I worked on setting up the Filter Mood fragment and filtering the mood history according to keyword search.
+1. I worked on setting up the Filter Mood fragment and filtering the mood history according to keyword search (US 04.04.01).
 2. Next I will work on Filtering the moods based on Mood Type and Durations
 3. Since the Mood Event class was changed, I had to change my filter implementation. 
 
@@ -22,7 +22,7 @@ Ayaan
 
 Samridhi
 
-1. I worked on collecting user permissions such as gallery, camera and location
+1. I worked on collecting user permissions such as gallery, camera and location (US 02.02.01).
 2. Next I will work on collecting other textual data, setting constraints and creating a mood event.
 3. I had to fix the Modd Event class so that Add Mood was creating a mood event instead of uploading data separately in the database. 
 
