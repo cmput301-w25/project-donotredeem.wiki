@@ -12,25 +12,25 @@ Aditya
 
 1. I worked on setting up the Filter Mood fragment and filtering the mood history according to keyword search.
 2. Next I will work on Filtering the moods based on Mood Type and Durations
-3. 
+3. Since the Mood Event class was changed, I had to change my filter implementation. 
 
 Ayaan
 
 1. Worked on implementing the updated database approach. 
-2. After setting up the database, I will work on adding the moods to the database.
-3. 
+2. After setting up the database, I will work on adding the moods to the database as per User.
+3. The TA advised to change the decided structure of the database so I had to change the structure for better storage.
 
 Samridhi
 
 1. I worked on collecting user permissions such as gallery, camera and location
 2. Next I will work on collecting other textual data, setting constraints and creating a mood event.
-3. 
+3. I had to fix the Modd Event class so that Add Mood was creating a mood event instead of uploading data separately in the database. 
 
 Heer
 
 1. I worked on displaying demo moods on the Mood History and Profile Page.
 2. Next I will work on retrieving actual user moods from the database and displaying those in correct order.
-3. 
+3. Since the database was not yet working, I had to create moods and link them manually for testing in Mood History.
 
 Jayesh
 
