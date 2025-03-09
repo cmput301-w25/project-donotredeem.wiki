@@ -10,36 +10,36 @@ Reflection Questions:
 
 Aditya
 
-1. 
-2. 
+1. I worked on Filtering moods according to Mood Type and Durations.
+2. Next, I will work on User Profile Manager and start Unit Testing.
 3. 
 
 Ayaan
 
-1. 
-2. 
+1. I worked on Authentication.
+2. Next, I will work on Edit and Delete Mood and Javadocs. 
 3. 
 
 Samridhi
 
-1. 
-2. 
+1. I finished Add Mood, Resolved bugs and created all required constraints.
+2. Next, I will work on editing Figma, starting UML and UI Testing.
 3. 
 
 Heer
 
-1. 
-2. 
+1. I finished Mood History and resolved all bugs.
+2. Next, I will work on Viewing a specific mood and its complete details.
 3. 
 
 Jayesh
 
-1. 
-2. 
+1. I finished creating all required XMLs to allow navigation.
+2. Next, I will work on completing the transitions between the layouts. 
 3. 
 
 Ibrahim
 
-1. 
-2. 
+1. I finished creating the interface to allow Editing and Deleting a Mood.
+2. Next I will work on JavaDocs and complete UML. 
 3. 
