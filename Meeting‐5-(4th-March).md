@@ -34,7 +34,7 @@ Heer
 
 Jayesh
 
-1. I finished creating all required XMLs to allow navigation.
+1. I finished creating all required XMLs to allow navigation. Started working on the UML diagram and gathering all the information needed.
 2. Next, I will work on completing the transitions between the layouts (US 01.02.01).
 3. I had to learn about implementing smooth transitions. 
 
