@@ -42,4 +42,4 @@ Ibrahim
 
 1. I worked on creating the XMLS for Multiple Layouts (US 01.03.01 and US 02.04.01).
 2. Next I will implement the user interface as per Figma.
-3. 
+3. Not really
