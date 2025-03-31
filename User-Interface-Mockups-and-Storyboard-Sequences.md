@@ -31,7 +31,7 @@ Click [Here](https://github.com/cmput301-w25/project-donotredeem/blob/main/Proje
 
 ## Project Part 4 
 
-![DoNotRedeem CMPUT301's team library-4](https://github.com/user-attac
+
 
 Click[Here](https://github.com/user-attachments/files/19542123/DoNotRedeem.CMPUT301.s.team.library-3.pdf)
 hments/assets/134b3192-bd45-4b08-bd20-08819975d300)
