@@ -1,6 +1,11 @@
 Meeting Notes
 
-The TA provided feedback on our Figma mock-ups, suggesting improvements in the connections between different screens. Additionally, feedback from CRC cards should be incorporated into the UML diagram from Project Part 2. We discussed various aspects of the project, including database design, testing strategies, and user stories.
+Feedback provided:
+* 1/4 of the social situations was missing.
+* The date and time should be defaulted to current. 
+* Texts should be added under each emoticon describing the Emotion.
+* Filter should hold its selections.
+
 
 Reflection Questions:
 
