@@ -10,6 +10,7 @@ Welcome to the design documentation for our project. Here, you can preview and d
 ![Storyboard_new_DoNotRedeem](https://github.com/user-attachments/assets/c30938c1-d2d3-4586-9476-920d14556e8d)
 
 ## Project Part 4 
+<img width="11336" alt="storyboard pp4" src="https://github.com/user-attachments/assets/98b6aa35-d1d5-46c6-b7ed-c6713e33a097" />
 
 
 Click [Here](https://github.com/cmput301-w25/project-donotredeem/blob/main/Project_Documents/Storyboard_new_DoNotRedeem.pdf) to download the pdf version. 
