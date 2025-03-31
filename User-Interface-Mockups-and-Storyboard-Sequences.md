@@ -9,11 +9,17 @@ Welcome to the design documentation for our project. Here, you can preview and d
 ## Project Part 3 
 ![Storyboard_new_DoNotRedeem](https://github.com/user-attachments/assets/c30938c1-d2d3-4586-9476-920d14556e8d)
 
+Click [Here](https://github.com/cmput301-w25/project-donotredeem/blob/main/Project_Documents/Storyboard_new_DoNotRedeem.pdf) to download the pdf version. 
+
 ## Project Part 4 
 <img width="11336" alt="storyboard pp4" src="https://github.com/user-attachments/assets/98b6aa35-d1d5-46c6-b7ed-c6713e33a097" />
 
+Click [Here]()
+[DoNotRedeem CMPUT301's team library.pdf](https://github.com/user-attachments/files/19541580/DoNotRedeem.CMPUT301.s.team.library.pdf)
+ to download the pdf version. 
 
-Click [Here](https://github.com/cmput301-w25/project-donotredeem/blob/main/Project_Documents/Storyboard_new_DoNotRedeem.pdf) to download the pdf version. 
+
+
 
 ***
 
