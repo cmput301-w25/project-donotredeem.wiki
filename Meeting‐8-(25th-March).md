@@ -1,6 +1,5 @@
 Meeting Notes
 
-Feedback provided:
 
 Reflection Questions:
 
@@ -10,32 +9,32 @@ Reflection Questions:
 
 Aditya
 
-1. I worked on searching a user and viewing another user's profile. I resolved the Filter selection issue.
-2. Next, I will work on Unit Testing, Offline behaviour and Javadocs. 
+1. I worked on searching a user and viewing another user's profile. I resolved the Filter selection issue. (US 03.02.01 and US 03.03.01)
+2. Next, I will work on Unit Testing, Offline behaviour and Javadocs. (US 07.01.01)
 3. (?)
 
 Ayaan
 
 1. I worked on completing the Registration and QR code.
-2. Next, I will work on MoodJar, Offline behaviour and Javadocs. 
+2. Next, I will work on MoodJar, Offline behaviour and Javadocs. (US 07.01.01)
 3. (?)
 
 Samridhi
 
-1. I finished working on entering Geopoints for each Mood and User Profile Pictures.
+1. I finished working on entering Geopoints for each Mood and User Profile Pictures. (US 06.01.01, US 06.02.01)
 2. Next, I will work Unit Testing, fixing minor issues and Javadocs.
 3. (?)
 
 Heer
 
-1. I finished working on displaying Moods on Mood Map.
+1. I finished working on displaying Moods on Mood Map. (US 06.02.01, US 06.03.01 and US 06.04.01)
 2. Next, I will work on fixing minor issues and creating the Intro Page. 
 3. 
 
 Jayesh
 
-1. I worked on searching a user and  viewing another user's profile.
-2. Next, I will work on 
+1. I worked on searching a user and  viewing another user's profile. (US 03.02.01 and US 03.03.01)
+2. Next, I will work on fixing minor issues and Unit Testing.
 3. (?)
 
 Ibrahim
