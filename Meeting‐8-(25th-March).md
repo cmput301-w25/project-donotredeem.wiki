@@ -16,8 +16,8 @@ Aditya
 Ayaan
 
 1. I worked on completing the Registration and QR code.
-2. Next, I will work on MoodJar, Offline behaviour and Javadocs. (US 07.01.01)
-3. (?)
+2. Next, I will work on MoodJar, Offline behaviour, UI TEST and Javadocs. (US 07.01.01)
+3. Generating Javadocs was an issue 
 
 Samridhi
 
