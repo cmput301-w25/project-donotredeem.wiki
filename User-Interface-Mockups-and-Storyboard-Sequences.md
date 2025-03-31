@@ -5,8 +5,11 @@
 Welcome to the design documentation for our project. Here, you can preview and download our UI Mockups and Storyboard Sequences.
 
 ## Storyboard Sequences
+
+## Project Part 3 
 ![Storyboard_new_DoNotRedeem](https://github.com/user-attachments/assets/c30938c1-d2d3-4586-9476-920d14556e8d)
 
+## Project Part 4 
 
 
 Click [Here](https://github.com/cmput301-w25/project-donotredeem/blob/main/Project_Documents/Storyboard_new_DoNotRedeem.pdf) to download the pdf version. 
