@@ -14,7 +14,7 @@ Aditya
 
 1. I worked on following a user, requests and displaying follower and following count.(US 05.01.01, US 05.02.01 and US 05.02.01)
 2. Next, I will work on searching a user and viewing another user's profile. I will also work on holding the Filter selections. (US 03.02.01 and US 03.03.01)
-3. (?)
+3. Filter Fragment not showing selected buttons.
 
 Ayaan
 
@@ -26,7 +26,7 @@ Samridhi
 
 1. I finished working on Limiting picture size and the API for Mood Map. (US 02.01.01 and US 02.03.01)
 2. Next, I will work on entering Geopoints for each Mood and User Profile Pictures. (06.01.01)
-3. (?)
+3. No issues
 
 Heer
 
@@ -37,8 +37,8 @@ Heer
 Jayesh
 
 1. I worked on following a user and requests.
-2. Next, I will work on searching a user and  viewing another user's profile. (US 03.02.01 and US 03.03.01)
-3. (?)
+2. Next, I will work on searching for a user and viewing another user's profile. (US 03.02.01 and US 03.03.01)
+3. Firebase authentication not working properly during offline.
 
 Ibrahim
 
