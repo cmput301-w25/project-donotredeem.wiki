@@ -20,7 +20,7 @@ Ayaan
 
 1. I worked on adding and viewing comments on a post.(US 05.07.01 and US 05.07.02)
 2. Next, I will work on completing the Registration and QR code. 
-3. (?)
+3. Using a CASE structure to link multiple layouts.
 
 Samridhi
 
