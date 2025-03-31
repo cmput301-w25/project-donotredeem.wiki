@@ -35,7 +35,7 @@ Heer
 
 1. I finished working on Viewing a specific mood and its complete details. (US 01.04.01)
 2. Next, I will work on the Public/Private moods and Main page (Displaying moods of followed users). (US 01.07.01)
-3. (?)
+3. Couldn't work on the map as the API key was bugging
 
 Jayesh
 
