@@ -4,9 +4,9 @@ The TA provided feedback on our Figma mock-ups, suggesting improvements in the c
 
 Reflection Questions:
 
-What did you work on?
-What will you work on next?
-Is there anything blocking you?
+* What did you work on?
+* What will you work on next?
+* Is there anything blocking you?
 
 Aditya
 
