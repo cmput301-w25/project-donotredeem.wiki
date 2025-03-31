@@ -23,8 +23,19 @@ Click [Here](https://github.com/user-attachments/files/19541580/DoNotRedeem.CMPU
 ***
 
 ## UI Mock Up
+
+## Project Part 3 
 ![UI_Mock_Up_DoNotRedeem](https://github.com/user-attachments/assets/e9a2eb9c-647a-4c7a-b2d4-973cdb795840)
+
 Click [Here](https://github.com/cmput301-w25/project-donotredeem/blob/main/Project_Documents/UI_Mock_up_DoNotRedeem.pdf) to download the pdf version.
+
+## Project Part 4 
+
+![DoNotRedeem CMPUT301's team library-4](https://github.com/user-attac
+
+Click[Here](https://github.com/user-attachments/files/19542123/DoNotRedeem.CMPUT301.s.team.library-3.pdf)
+hments/assets/134b3192-bd45-4b08-bd20-08819975d300)
+
 
 ***
 
