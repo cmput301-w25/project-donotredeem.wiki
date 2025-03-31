@@ -44,4 +44,4 @@ Ibrahim
 
 1. I finished creating the XMLS for the comments functionality and adding texts under Emoticons. (US 05.07.01 and US 05.07.02)
 2. Next, I will work on the Analytics page.
-3. (?)
+3. No issues
