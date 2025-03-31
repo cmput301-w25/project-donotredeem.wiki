@@ -29,7 +29,7 @@ Samridhi
 
 1. I finished UI testing and edited the Figma according to the current UI. 
 2. Next, I will work on the Mood Map and Limiting picture size and new constraints. (US 02.01.01 and US 02.03.01)
-3. (?)
+3. Setting Up API keys
 
 Heer
 
@@ -41,7 +41,7 @@ Jayesh
 
 1. I finished working on the transitions between the layouts.
 2. Next, I will work on searching a user, viewing another user's profile, following a user and requests. (US 03.02.01, US 03.03.01, US 05.01.01, US 05.02.01 and US 05.02.01)
-3. (?)
+3. Errors in XML files when follower/following is pressed and the following/follower list not updating properly
 
 Ibrahim
 
