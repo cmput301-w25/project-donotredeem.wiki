@@ -30,8 +30,8 @@ Samridhi
 
 Heer
 
-1. I finished working on Main page (Displaying moods of followed users) and displaying the user's own Moods on the Map.
-2. Next, I will work on displaying the Moods of followed users and 5km filter. 
+1. I finished working on Main page (Displaying moods of followed users) and Public/Private moods. 
+2. Next, I will work on displaying the Moods MoodMap.
 3. I was confused about how to display moods on the Map if two moods had the same exact location.
 
 Jayesh
