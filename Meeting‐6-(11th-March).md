@@ -23,7 +23,7 @@ Ayaan
 
 1. I worked on Edit and Delete functionality, and UI testing. (01.05.01 and 01.06.01)
 2. Next, I will work on adding and viewing comments on a post. (US 05.07.01 and US 05.07.02)  
-3. (?)
+3. Setting the Comments in the adapter with the slide feature was an issue.
 
 Samridhi
 
