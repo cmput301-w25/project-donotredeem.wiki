@@ -39,6 +39,6 @@ Jayesh
 
 Ibrahim
 
-1. I finished creating the Analytics page.
+1. I finished creating the Analytics page. (WOW factor)
 2. Next, I will work on updating the UML and Unit Testing.
-3. (?)
+3. Working with graphs and adding emojis instead of text on the X-axis.
